@@ -45,3 +45,39 @@ This project will progress through four distinct phases. The preparation phase h
 * **Dr. Patrick Thompson** (Fisheries and Ocean Canada, ORCID: [0000-0002-5278-9045](https://orcid.org/0000-0002-5278-9045))
 
 * **Dr. Yi Xu** (Washington Department of Fish and Wildlife, [Profile](https://www.researchgate.net/profile/Yi-Xu-49))
+   
+   
+## GitHub tools  
+### Issues 
+GitHub Issues works inside a GitHub repo to plan, discuss, and track ideas, tasks, feature requests, and bugs.
+[about issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues)  
+[short video](https://www.youtube.com/watch?v=6HWw7rhwvtY&t=2)
+
+Key Features  
+* **Hierarchy & Relationships:** Break large tasks into sub-issues and track issue dependencies. [Quickstart](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart)   
+* **Metadata & Organization:** Add assignees, labels, issue types, milestones, and custom fields.    
+* **Project Boards:** Connect issues to GitHub Projects to view work as boards, tables, or custom charts across repositories.  
+[youtube](https://www.youtube.com/watch?v=6HWw7rhwvtY&t=2)   
+* **Code & AI Integration:** Link pull requests, branches, or specific lines of code, and delegate tasks to *GitHub Copilot.*  
+[github platform](https://github.com/platform)  
+
+Creating an Issue  
+1. Go to your repository on GitHub, select Issues tab.
+2. Click New issue (or choose an issue template if available).
+3. Enter a descriptive title and details, set labels/assignees/milestones, and submit.
+[creating an issue](https://docs.github.com/articles/creating-an-issue)   
+4. You can also create/manage issues via GitHub CLI, GitHub Desktop, GitHub Mobile, or the REST and GraphQL APIs.
+[about issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues)   
+
+Service Status  
+If you are checking for platform disruptions rather than the feature: [GitHub Status](https://www.githubstatus.com/) lists live operational health;  [Downdetector](https://downdetector.ca/status/github/) tracks user-reported outages.  
+
+### Pages   
+GitHub Pages turns a GitHub repo into a live, and **public**, website — separate hosting not required. It takes HTML, CSS, and JavaScript files straight from a GitHub repo, (optionally) runs the files through a build process, and publishes a website.
+[examples](https://github.com/collections/github-pages-examples).   
+
+Getting started to, step by step: [quickstart](https://docs.github.com/en/pages/quickstart)  
+
+To add/edit new pages, add posts, requires(?) Jekyll. [Instructions](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-content-to-your-github-pages-site-using-jekyll#about-content-in-jekyll-sites)  
+
+### Actions   
