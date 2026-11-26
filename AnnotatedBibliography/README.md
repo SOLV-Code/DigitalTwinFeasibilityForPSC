@@ -40,6 +40,15 @@ Among the challenges of moving from 1950’s stock-recruit models to individual-
 
 ## Digital Twins - Other Biological / Ecological Applications
 
+### Carey _et al._ (MS 2026)
+**Carey, C.C., Breef-Pilz, A., Delany, A.D., Daneshmand, V., Figueiredo, R.J., Hanson, P.C., Lewis, A.S.L., Olsson, F., Schreiber, M.E., and Thomas, R.Q. 2026. A real-time, automated ecological monitoring workflow and data publication program to enable daily ecosystem forecasting. ESS Open Archive (1105). ESS Open Archive.** [doi:10.22541/essoar.15011733/v1](https://doi.org/10.22541/essoar.15011733/v1).   
+* an end-to-end workflow for ecological data quality assurance/quality control (QA/QC) and access that enables near-term, iterative forecasting of multiple ecosystem variables at daily time scales – that can feasibly be implemented by small research teams.  
+* the arrival of data on GitHub or a timer triggers QA/QC scripts via GitHub Actions, and triggers 
+ forecast models. The majority of the code executed within this GitHub-based pipeline is written in R.  
+* full example using FLARE (the Forecasting Lake And Reservoir Ecosystems source forecasting system) for forecasts of Falling Creek Reservoir, updated daily via data assimilation of new streaming sensor data (water temperature, dissolved oxygen, chlorophyll-a) and manual data (Secchi depth).  
+* 10 years accumulated experience and improvement.  
+* Future efforts could shift toward developing agentic workflows that (a) decrease the need for human intervention (especially data reviews) and (b) provide training materials: reusable documentation, virtual classes, recorded tutorials, standardized workshop modules.   
+
 ### De Koning et al. (2023)  
 **de Koning K, J. Broekhuijsen, I. Kühn, O. Ovaskainen, F. Taubert,. D. Endresen, D. Schigel, and V. Grimm (2023) Digital twins: dynamic model-data fusion for ecology. [Trends in Ecology & Evolution, October 2023, Vol. 38, No. 10](https://doi.org/10.1016/j.tree.2023.04.010)**  
 * This paper provides a perspective what a digital twin is and is not, within the context of ecology. Specifically, they argue that digital twins *"are not just big models of everything, containing big data and machine learning. Rather, the strength of DTs is in combining data, models, and domain knowledge, and their continuous alignment with the real world."*
