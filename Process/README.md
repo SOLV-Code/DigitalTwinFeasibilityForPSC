@@ -81,3 +81,26 @@ Getting started to, step by step: [quickstart](https://docs.github.com/en/pages/
 To add/edit new pages, add posts, requires(?) Jekyll. [Instructions](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-content-to-your-github-pages-site-using-jekyll#about-content-in-jekyll-sites)  
 
 ### Actions   
+GitHub Actions is a continuous integration and continuous delivery (CI/CD) platform. It lets you/us build, test, and deploy _steps_ in _jobs_ in a _workflow_ …  automatically.   
+
+**The idea:** A digital twin is a workflow that routinely and automatically reads a data source (or several) and kicks off subsequent steps: transform, load, simulate, report,.   
+Actions lets you automatically run a workflow when an _event_ happens in your repository, including something scheduled: read a river gauge every morning, check for a survey report,. 
+This is an accessible and efficient route to experiments with Salmon Digital Twins, albeit nontrivial. 
+[Understanding Github Actions](https://docs.github.com/en/actions/get-started/understand-github-actions#next-steps)   
+
+A workflow can proceed as _jobs_ (a suite of steps) across separated computers. A step can be an AI agent with skills: https://github.com/features/actions. Steps and jobs can be in containers (Docker, Kubernetes).
+GitHub provides Linux, Windows, and macOS virtual machines to run a workflow, or we can host _runners_ (executable code) elsewhere. 
+Hopefully there are IT gunslingers amongst collaborators – speak up! –  to help mere ecologists deal with 2026 technology.
+
+### Interactive Website
+The shinylive package lets us host a Shiny app directly on GitHub Pages:
+[Rshiny/shinylive](https://hbctraining.github.io/Training-modules/RShiny/lessons/shinylive.html)   
+Mentioned because we need to consider _user experience_ from the get-go. 
+
+**How:** Standard GitHub Pages only serve static files, so traditional Shiny apps cannot run there – they need a live R or Python server.
+BUT shinylive solves this by compiling your app into WebAssembly (via webR for R or Pyodide for Python), shifting all the computing from a server directly into the visitor's web browser.   
+More:   
+	[r-shinylive](https://posit-dev.github.io/r-shinylive/)  
+ [Wytamma](https://github.com/Wytamma/shiny-github)  
+ [Gemini précis:](https://share.google/aimode/lz9ECrIVoS3JYQAUY) 
+
